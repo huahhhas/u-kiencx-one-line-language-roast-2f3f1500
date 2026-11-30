@@ -1,0 +1,1 @@
+PHP makes every variable wear a dollar sign, so even a hello-world program looks like it is invoicing you.
